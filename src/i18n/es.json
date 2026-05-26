@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "menu": "MENÚ",
+    "servicios": "Servicios",
+    "como": "Cómo funciona",
+    "nosotros": "Quiénes somos",
+    "contacto": "Contacto"
+  },
+  "hero": {
+    "location": "CORRECCIÓN LITERARIA · EN LÍNEA",
+    "h1": "Así estaba escrito.",
+    "sub": "Hasta que llegamos nosotros.",
+    "desc": "Corrección de estilo y ortotipográfica. Para textos que merecen ser leídos.",
+    "cta": "SOLICITAR PRESUPUESTO →"
+  },
+  "statement": {
+    "quote": "\"El texto no estaba mal. Solo podía estar mejor.\"",
+    "attr": "— [sic]"
+  },
+  "servicios": {
+    "label": "SERVICIOS",
+    "items": [
+      { "num": "01", "name": "Corrección de estilo", "tags": "Voz · Fluidez · Coherencia · Ritmo narrativo" },
+      { "num": "02", "name": "Corrección ortotipográfica", "tags": "Ortografía · Puntuación · Normativa RAE" },
+      { "num": "03", "name": "Revisión integral", "tags": "Estilo + ortotipografía · Manuscrito completo" }
+    ]
+  },
+  "como": {
+    "label": "CÓMO FUNCIONA",
+    "h2": "Simple. Sin complicaciones.",
+    "pasos": [
+      { "num": "01", "title": "Envías tu texto", "desc": "Comparte el documento por email. Cualquier formato." },
+      { "num": "02", "title": "Recibes presupuesto", "desc": "En 24 horas te enviamos un presupuesto sin compromiso." },
+      { "num": "03", "title": "Corregimos", "desc": "Trabajamos sobre el texto con comentarios y control de cambios." },
+      { "num": "04", "title": "Entregamos", "desc": "Recibes el texto corregido en el plazo acordado." }
+    ]
+  },
+  "nosotros": {
+    "label": "QUIÉNES SOMOS",
+    "h2": "Dos correctores. Una obsesión.",
+    "desc": "Escritores, correctores y programadores. Entendemos el texto desde dentro."
+  },
+  "contacto": {
+    "label": "CONTACTO",
+    "h2": "Hablemos.",
+    "desc": "Escríbenos y te respondemos en menos de 24 horas.",
+    "email": "hola@sic-correccion.es",
+    "cta": "ENVIAR EMAIL →"
+  },
+  "presupuesto": {
+    "titulo": "Solicitar presupuesto",
+    "nombre": "Nombre",
+    "email": "Email",
+    "servicio": "Servicio",
+    "servicio_placeholder": "Elige un servicio",
+    "servicio_estilo": "Corrección de estilo",
+    "servicio_orto": "Corrección ortotipográfica",
+    "servicio_integral": "Revisión integral",
+    "texto": "Cuéntanos tu proyecto",
+    "texto_placeholder": "Tipo de texto, extensión aproximada, plazo...",
+    "enviar": "ENVIAR SOLICITUD →",
+    "enviado": "¡Recibido! Te escribimos en menos de 24 horas.",
+    "cerrar": "✕"
+  },
+  "footer": {
+    "links": "IG · LI · © 2026"
+  }
+}

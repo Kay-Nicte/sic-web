@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "menu": "MENU",
+    "servicios": "Services",
+    "como": "How it works",
+    "nosotros": "Who we are",
+    "contacto": "Contact"
+  },
+  "hero": {
+    "location": "LITERARY PROOFREADING · ONLINE",
+    "h1": "It was written this way.",
+    "sub": "Until we got involved.",
+    "desc": "Style and copy editing. For texts that deserve to be read.",
+    "cta": "REQUEST A QUOTE →"
+  },
+  "statement": {
+    "quote": "\"The text wasn't bad. It could just be better.\"",
+    "attr": "— [sic]"
+  },
+  "servicios": {
+    "label": "SERVICES",
+    "items": [
+      { "num": "01", "name": "Style editing", "tags": "Voice · Flow · Coherence · Narrative rhythm" },
+      { "num": "02", "name": "Copy editing", "tags": "Spelling · Punctuation · Style guide" },
+      { "num": "03", "name": "Full revision", "tags": "Style + copy editing · Complete manuscript" }
+    ]
+  },
+  "como": {
+    "label": "HOW IT WORKS",
+    "h2": "Simple. No complications.",
+    "pasos": [
+      { "num": "01", "title": "Send your text", "desc": "Share the document by email. Any format." },
+      { "num": "02", "title": "Receive a quote", "desc": "Within 24 hours we send you a no-commitment quote." },
+      { "num": "03", "title": "We edit", "desc": "We work on the text with comments and track changes." },
+      { "num": "04", "title": "We deliver", "desc": "You receive the edited text within the agreed deadline." }
+    ]
+  },
+  "nosotros": {
+    "label": "WHO WE ARE",
+    "h2": "Two editors. One obsession.",
+    "desc": "Writers, editors and developers. We understand text from the inside."
+  },
+  "contacto": {
+    "label": "CONTACT",
+    "h2": "Let's talk.",
+    "desc": "Write to us and we'll get back to you in less than 24 hours.",
+    "email": "hola@sic-correccion.es",
+    "cta": "SEND EMAIL →"
+  },
+  "presupuesto": {
+    "titulo": "Request a quote",
+    "nombre": "Name",
+    "email": "Email",
+    "servicio": "Service",
+    "servicio_placeholder": "Choose a service",
+    "servicio_estilo": "Style editing",
+    "servicio_orto": "Copy editing",
+    "servicio_integral": "Full revision",
+    "texto": "Tell us about your project",
+    "texto_placeholder": "Type of text, approximate length, deadline...",
+    "enviar": "SEND REQUEST →",
+    "enviado": "Received! We'll get back to you within 24 hours.",
+    "cerrar": "✕"
+  },
+  "footer": {
+    "links": "IG · LI · © 2026"
+  }
+}
